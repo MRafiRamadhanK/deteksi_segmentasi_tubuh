@@ -1,0 +1,73 @@
+# Python cache & notebooks
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.ipynb_checkpoints/
+
+# Virtual environments & secrets
+venv/
+env/
+.venv/
+.env
+
+# IDE & Editor
+.vscode/
+.idea/
+
+# Model weights, exports & partial downloads (simpan terpisah)
+*.pt
+*.pth
+*.onnx
+*.engine
+*.trt
+*.safetensors
+*.part
+
+# Video dataset & media besar (melebihi limit 100MB GitHub)
+videodataset/
+uploads/
+recordings/
+snapshots/
+*.mp4
+*.MP4
+*.avi
+*.mov
+*.mkv
+*.webm
+*.m4v
+
+# Arsip lama & file sementara (799 MB+ backup/model eksperimen/log)
+arsip_lama/
+scratch/
+runs/
+
+# Dokumen penulisan skripsi, jurnal referensi, paper, & presentasi (248 MB)
+# Simpan terpisah di Google Drive / OneDrive agar repo GitHub tetap ringan
+penulisan/
+
+# Artefak besar hasil evaluasi/ablasi (gambar frame & log/array biner)
+ablation_temporal/validasi_end_to_end/frames/
+ablation_temporal/validasi_cabangB/dataset/*.npz
+ablation_temporal/validasi_cabangB/outputs/log_frame_by_frame_cabangB.csv
+*.npz
+
+# Arsip terkompresi & log
+*.zip
+*.rar
+*.7z
+*.log
+*.tmp
+*.bak
+
+# Microsoft Office temporary lock files
+~$*
+
+# Dataset (besar, simpan terpisah)
+data/
+
+# OS stuff
+.DS_Store
+Thumbs.db
+desktop.ini

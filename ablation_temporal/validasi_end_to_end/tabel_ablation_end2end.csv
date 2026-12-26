@@ -1,0 +1,5 @@
+﻿Tahap,Konfigurasi,Binary Acc (%),Binary Precision (%),Binary Recall (%),Binary F1 (%),Delta Binary F1,Cumu Delta Binary F1,7-Cls Acc (%),7-Cls Macro-F1 (%),Delta 7Cls F1,Cumu Delta 7Cls F1,TP,TN,FP,FN
+1,Baseline: YOLO26s-seg + Multi-Object Tracker + IPM Kinematics,85.54,88.68,88.68,88.68,0.00,0.00,74.7,57.39,0.00,0.00,47,24,6,6
+2,YOLO26s-seg + Multi-Object Tracker + IPM + 1D-TCN,80.72,84.91,84.91,84.91,-3.77,-3.77,69.88,61.56,+4.16,+4.16,45,22,8,8
+3,YOLO26s-seg + Multi-Object Tracker + IPM + 1D-TCN + BiGRU,81.93,86.54,84.91,85.71,+0.81,-2.96,72.29,63.36,+1.80,+5.97,45,23,7,8
+4,YOLO26s-seg + Multi-Object Tracker + IPM + 1D-TCN + BiGRU + Self-Attention (Full SpatioTemporalManeuverNet),80.72,84.91,84.91,84.91,-0.81,-3.77,72.29,64.1,+0.74,+6.71,45,22,8,8

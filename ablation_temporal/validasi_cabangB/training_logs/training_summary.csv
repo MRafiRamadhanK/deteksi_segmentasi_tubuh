@@ -1,0 +1,5 @@
+Tahap,Konfigurasi,Params,Best Epoch,Val Acc (%),Val Macro-F1 (%),Val Loss,"Latensi GPU (ms, b=16)",Weights
+1,Baseline: YOLO26s-seg + Multi-Object Tracker + IPM Kinematics,0,-,85.04,70.25,0.4488,0.311,"(Rule Kinematika IPM, tanpa .pt)"
+2,YOLO26s-seg + Multi-Object Tracker + IPM + 1D-TCN,18195,18/50,98.51,97.59,0.2764,0.82,ablation_temporal\validasi_cabangB\weights\02_tcn.pt
+3,YOLO26s-seg + Multi-Object Tracker + IPM + 1D-TCN + BiGRU,48723,30/50,98.47,97.52,0.2835,0.975,ablation_temporal\validasi_cabangB\weights\03_tcn_bigru.pt
+4,YOLO26s-seg + Multi-Object Tracker + IPM + 1D-TCN + BiGRU + Self-Attention (Full SpatioTemporalManeuverNet),53427,21/50,98.47,97.51,0.2931,1.152,ablation_temporal\validasi_cabangB\weights\04_full_spatiotemporal.pt

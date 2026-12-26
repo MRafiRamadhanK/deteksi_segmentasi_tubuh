@@ -1,0 +1,5 @@
+﻿Tahap,Konfigurasi,Params,Accuracy (%),Macro-F1 (%),Precision (%),Recall (%),Delta F1,Cumu Delta F1,Delta Acc,Cumu Delta Acc
+1,Baseline: YOLO26s-seg + Multi-Object Tracker + IPM Kinematics,0,81.93,64.35,85.36,57.79,0.00,0.00,0.00,0.00
+2,YOLO26s-seg + Multi-Object Tracker + IPM + 1D-TCN,18195,77.11,69.57,66.33,75.67,+5.22,+5.22,-4.82,-4.82
+3,YOLO26s-seg + Multi-Object Tracker + IPM + 1D-TCN + BiGRU,48723,79.52,71.93,69.21,76.77,+2.36,+7.58,+2.41,-2.41
+4,YOLO26s-seg + Multi-Object Tracker + IPM + 1D-TCN + BiGRU + Self-Attention (Full SpatioTemporalManeuverNet),53427,79.52,71.86,69.72,76.77,-0.08,+7.50,+0.00,-2.41

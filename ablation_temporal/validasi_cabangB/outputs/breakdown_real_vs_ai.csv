@@ -1,0 +1,17 @@
+﻿Subset,Sampel,Tahap,Konfigurasi,Man_Acc (%),Man_MacroF1 (%),Bin_F1 (%),7Cls_MacroF1 (%)
+ALL_CLIPS,83,1,Baseline: YOLO26s-seg + Multi-Object Tracker + IPM Kinematics,81.93,64.35,88.68,57.39
+ALL_CLIPS,83,2,YOLO26s-seg + Multi-Object Tracker + IPM + 1D-TCN,77.11,69.57,84.91,61.56
+ALL_CLIPS,83,3,YOLO26s-seg + Multi-Object Tracker + IPM + 1D-TCN + BiGRU,79.52,71.93,85.71,63.36
+ALL_CLIPS,83,4,YOLO26s-seg + Multi-Object Tracker + IPM + 1D-TCN + BiGRU + Self-Attention (Full SpatioTemporalManeuverNet),79.52,71.86,84.91,64.1
+REAL_ONLY,83,1,Baseline: YOLO26s-seg + Multi-Object Tracker + IPM Kinematics,81.93,64.35,88.68,57.39
+REAL_ONLY,83,2,YOLO26s-seg + Multi-Object Tracker + IPM + 1D-TCN,77.11,69.57,84.91,61.56
+REAL_ONLY,83,3,YOLO26s-seg + Multi-Object Tracker + IPM + 1D-TCN + BiGRU,79.52,71.93,85.71,63.36
+REAL_ONLY,83,4,YOLO26s-seg + Multi-Object Tracker + IPM + 1D-TCN + BiGRU + Self-Attention (Full SpatioTemporalManeuverNet),79.52,71.86,84.91,64.1
+SIANG,68,1,Baseline: YOLO26s-seg + Multi-Object Tracker + IPM Kinematics,85.29,71.31,90.91,63.78
+SIANG,68,2,YOLO26s-seg + Multi-Object Tracker + IPM + 1D-TCN,79.41,70.33,87.36,65.45
+SIANG,68,3,YOLO26s-seg + Multi-Object Tracker + IPM + 1D-TCN + BiGRU,82.35,73.62,88.37,67.61
+SIANG,68,4,YOLO26s-seg + Multi-Object Tracker + IPM + 1D-TCN + BiGRU + Self-Attention (Full SpatioTemporalManeuverNet),82.35,72.93,87.36,68.71
+MALAM,15,1,Baseline: YOLO26s-seg + Multi-Object Tracker + IPM Kinematics,66.67,39.42,77.78,47.05
+MALAM,15,2,YOLO26s-seg + Multi-Object Tracker + IPM + 1D-TCN,66.67,68.89,73.68,69.97
+MALAM,15,3,YOLO26s-seg + Multi-Object Tracker + IPM + 1D-TCN + BiGRU,66.67,68.89,73.68,69.97
+MALAM,15,4,YOLO26s-seg + Multi-Object Tracker + IPM + 1D-TCN + BiGRU + Self-Attention (Full SpatioTemporalManeuverNet),66.67,68.89,73.68,69.97

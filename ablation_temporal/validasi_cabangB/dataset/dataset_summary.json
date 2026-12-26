@@ -1,0 +1,172 @@
+{
+  "seed": 42,
+  "val_ratio": 0.2,
+  "total_sequences": 9776,
+  "real_sequences_total": 3630,
+  "real_per_class": {
+    "lurus": 3110,
+    "kiri": 260,
+    "kanan": 260
+  },
+  "real_per_video": {
+    "nyobates.MP4": {
+      "total": 600,
+      "lurus": 572,
+      "kiri": 14,
+      "kanan": 14
+    },
+    "pagijakarta.mp4": {
+      "total": 602,
+      "lurus": 528,
+      "kiri": 37,
+      "kanan": 37
+    },
+    "ringroad_maghrib.MP4": {
+      "total": 616,
+      "lurus": 414,
+      "kiri": 101,
+      "kanan": 101
+    },
+    "ringroad_maghrib2.MP4": {
+      "total": 606,
+      "lurus": 578,
+      "kiri": 14,
+      "kanan": 14
+    },
+    "tamanbanntul_sore.MP4": {
+      "total": 606,
+      "lurus": 424,
+      "kiri": 91,
+      "kanan": 91
+    },
+    "umy_isya.MP4": {
+      "total": 600,
+      "lurus": 594,
+      "kiri": 3,
+      "kanan": 3
+    }
+  },
+  "curriculum_sequences_total": 2880,
+  "curriculum_per_class": {
+    "lurus": 1440,
+    "kiri": 720,
+    "kanan": 720
+  },
+  "ai_sequences_total": 3266,
+  "ai_per_class": {
+    "lurus": 2722,
+    "kiri": 272,
+    "kanan": 272
+  },
+  "ai_per_video": {
+    "seinnyala_lurus.mp4": {
+      "total": 302,
+      "lurus": 302,
+      "kiri": 0,
+      "kanan": 0
+    },
+    "senkanan_belokkiri.mp4": {
+      "total": 156,
+      "lurus": 88,
+      "kiri": 34,
+      "kanan": 34
+    },
+    "senkanan_belokkiri_malem.mp4": {
+      "total": 128,
+      "lurus": 62,
+      "kiri": 33,
+      "kanan": 33
+    },
+    "senkiri_belokkanan.mp4": {
+      "total": 148,
+      "lurus": 66,
+      "kiri": 41,
+      "kanan": 41
+    },
+    "senkiri_belokkanan_malam.mp4": {
+      "total": 136,
+      "lurus": 56,
+      "kiri": 40,
+      "kanan": 40
+    },
+    "senmati_belokkanan_ai.mp4": {
+      "total": 124,
+      "lurus": 70,
+      "kiri": 27,
+      "kanan": 27
+    },
+    "senmati_belokkanan_malem_ai.mp4": {
+      "total": 148,
+      "lurus": 96,
+      "kiri": 26,
+      "kanan": 26
+    },
+    "senmati_belokkanan_malem_rame_ai.mp4": {
+      "total": 308,
+      "lurus": 286,
+      "kiri": 11,
+      "kanan": 11
+    },
+    "senmati_belokkanan_rame_ai.mp4": {
+      "total": 308,
+      "lurus": 308,
+      "kiri": 0,
+      "kanan": 0
+    },
+    "senmati_belokkiri_ai.mp4": {
+      "total": 122,
+      "lurus": 54,
+      "kiri": 34,
+      "kanan": 34
+    },
+    "senmati_belokkiri_malem_ai.mp4": {
+      "total": 88,
+      "lurus": 56,
+      "kiri": 16,
+      "kanan": 16
+    },
+    "senmati_belokkiri_malem_rame_ai.mp4": {
+      "total": 300,
+      "lurus": 300,
+      "kiri": 0,
+      "kanan": 0
+    },
+    "senmati_belokkiri_rame.mp4": {
+      "total": 302,
+      "lurus": 302,
+      "kiri": 0,
+      "kanan": 0
+    },
+    "senmati_menyalipkanan.mp4": {
+      "total": 90,
+      "lurus": 90,
+      "kiri": 0,
+      "kanan": 0
+    },
+    "sennyala+mati_belokkiri_rame.mp4": {
+      "total": 300,
+      "lurus": 300,
+      "kiri": 0,
+      "kanan": 0
+    },
+    "siang_fulllurus.mp4": {
+      "total": 306,
+      "lurus": 286,
+      "kiri": 10,
+      "kanan": 10
+    }
+  },
+  "train_total": 7022,
+  "train_per_class": {
+    "lurus": 5182,
+    "kiri": 920,
+    "kanan": 920
+  },
+  "val_total": 2754,
+  "val_per_class": {
+    "lurus": 2090,
+    "kiri": 332,
+    "kanan": 332
+  },
+  "group_leakage": false
+}
